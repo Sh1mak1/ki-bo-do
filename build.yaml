@@ -13,19 +13,12 @@
 
 ---
 include:
-<<<<<<< HEAD
   # ドングル構成は今回使用せず、ビルドエラーになるためコメントアウト
-  # - board: nice_nano
+  # - board: nice_nano//zmk
   #   shield: cornix_dongle_adapter cornix_dongle_eyelash dongle_display
   #   snippet: studio-rpc-usb-uart nrf52840-nosd
   #   artifact-name: cornix_dongle_nosd
 
-=======
-  - board: nice_nano//zmk
-    shield: cornix_dongle_adapter cornix_dongle_eyelash dongle_display
-    snippet: studio-rpc-usb-uart nrf52840-nosd
-    artifact-name: cornix_dongle_nosd
->>>>>>> upstream/main
   # dongle screen not yet supports zephyr4
   # - board: seeeduino_xiao_ble
   #   shield: cornix_dongle_adapter dongle_screen
@@ -35,55 +28,32 @@ include:
   #   shield: cornix_dongle_adapter dongle_screen
   #   snippet: studio-rpc-usb-uart
   #   artifact-name: cornix_dongle_zds_nano
-<<<<<<< HEAD
 
   # 左手用 (ドングルなし構成) - ZMK Studio対応
-  - board: cornix_left
-=======
   - board: cornix_left//zmk
->>>>>>> upstream/main
     # shield: cornix_indicator
     snippet: studio-rpc-usb-uart
     cmake-args: -DCONFIG_ZMK_STUDIO=y
     artifact-name: cornix_left_default_nosd
 
-<<<<<<< HEAD
   # ドングル用の左手構成も不要なのでコメントアウト
-  # - board: cornix_ph_left
+  # - board: cornix_ph_left//zmk
   #   # shield: cornix_indicator
   #   artifact-name: cornix_left_for_dongle_nosd
 
   # 右手用
-  - board: cornix_right
+  - board: cornix_right//zmk
     # shield: cornix_indicator
     artifact-name: cornix_right_nosd
 
   # ペアリングリセット用 (右手リセットだけで基本的に両対応可能)
-  - board: cornix_right
-=======
-  - board: cornix_ph_left//zmk
-    # shield: cornix_indicator
-    artifact-name: cornix_left_for_dongle_nosd
-
   - board: cornix_right//zmk
-    # shield: cornix_indicator
-    artifact-name: cornix_right_nosd
-
-  - board: cornix_right//zmk
->>>>>>> upstream/main
     shield: settings_reset
     snippet: studio-rpc-usb-uart nrf52840-nosd
     artifact-name: cornix_reset
 
-<<<<<<< HEAD
   # ドングル(nice_nano)のリセット用も不要なのでコメントアウト
-  # - board: nice_nano
+  # - board: nice_nano//zmk
   #   shield: settings_reset
   #   snippet: studio-rpc-usb-uart nrf52840-nosd
   #   artifact-name: reset_nicenano_nosd
-=======
-  - board: nice_nano//zmk
-    shield: settings_reset
-    snippet: studio-rpc-usb-uart nrf52840-nosd
-    artifact-name: reset_nicenano_nosd
->>>>>>> upstream/main

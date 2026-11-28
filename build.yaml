@@ -31,7 +31,7 @@ include:
 
   # 左手用 (ドングルなし構成) - ZMK Studio対応
   - board: cornix_left//zmk
-    # shield: cornix_indicator
+    shield: cornix_indicator
     snippet: studio-rpc-usb-uart
     cmake-args: -DCONFIG_ZMK_STUDIO=y
     artifact-name: cornix_left_default_nosd
@@ -43,7 +43,7 @@ include:
 
   # 右手用
   - board: cornix_right//zmk
-    # shield: cornix_indicator
+    shield: cornix_indicator
     artifact-name: cornix_right_nosd
 
   # ペアリングリセット用 (右手リセットだけで基本的に両対応可能)

@@ -34,7 +34,6 @@
 #define ZMK_POINTING_DEFAULT_SCRL_VAL 15
 
 #include <behaviors.dtsi>
-#include <behaviors/rgbled_widget.dtsi>
 #include <dt-bindings/zmk/bt.h>
 #include <dt-bindings/zmk/keys.h>
 #include <dt-bindings/zmk/pointing.h>
@@ -139,6 +138,27 @@
             label = "enc_to_layer";
             #sensor-binding-cells = <0>;
             bindings = <&to 3>, <&to 0>;
+        };
+
+        ind_bat: ind_bat {
+            compatible = "zmk,behavior-rgbled-widget";
+            #binding-cells = <0>;
+            display-name = "ind_bat";
+            indicate-battery;
+        };
+
+        ind_con: ind_con {
+            compatible = "zmk,behavior-rgbled-widget";
+            #binding-cells = <0>;
+            display-name = "ind_con";
+            indicate-connectivity;
+        };
+
+        ind_lyr: ind_lyr {
+            compatible = "zmk,behavior-rgbled-widget";
+            #binding-cells = <0>;
+            display-name = "ind_lyr";
+            indicate-layer;
         };
     };
 

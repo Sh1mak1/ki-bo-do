@@ -242,19 +242,19 @@
 
         layer_8 {
             bindings = <
-&trans          &trans        &mkp LCLK     &mkp MCLK  &trans     &trans                                       &trans  &kp N7  &kp N8  &kp N9   &trans  &trans
-&trans          &trans        &trans        &trans     &mkp RCLK  &kp LG(LS(RIGHT_ARROW))                      &trans  &kp N4  &kp N5  &kp N6   &trans  &trans
-&trans          &trans        &trans        &trans     &trans     &trans                   &sys_reset  &trans  &trans  &kp N1  &kp N2  &kp N3   &trans  &trans
-&bt BT_CLR_ALL  &bt BT_SEL 0  &bt BT_SEL 1  &trans     &trans     &trans                                       &trans  &trans  &kp N0  &kp DOT  &trans  &trans
+&trans        &trans        &mkp LCLK     &mkp MCLK  &trans     &trans                                       &trans  &kp N7  &kp N8  &kp N9   &trans  &trans
+&trans        &trans        &trans        &trans     &mkp RCLK  &kp LG(LS(RIGHT_ARROW))                      &trans  &kp N4  &kp N5  &kp N6   &trans  &trans
+&bt BT_SEL 3  &trans        &trans        &trans     &trans     &trans                   &sys_reset  &trans  &trans  &kp N1  &kp N2  &kp N3   &trans  &trans
+&bt BT_SEL 2  &bt BT_SEL 0  &bt BT_SEL 1  &trans     &trans     &trans                                       &mo 9   &trans  &kp N0  &kp DOT  &trans  &trans
             >;
         };
 
         layer_9 {
             bindings = <
-&bt BT_SEL 0  &sys_reset  &trans  &trans  &trans  &trans                  &trans  &trans  &trans  &trans  &trans  &trans
-&bt BT_SEL 1  &trans      &trans  &trans  &trans  &trans                  &trans  &trans  &trans  &trans  &trans  &trans
-&bt BT_SEL 2  &trans      &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
-&bt BT_SEL 3  &trans      &trans  &trans  &trans  &trans                  &trans  &trans  &trans  &trans  &trans  &trans
+&trans         &trans         &trans         &trans  &trans      &trans                  &trans  &trans  &trans  &trans  &trans  &trans
+&trans         &trans         &trans         &trans  &sys_reset  &trans                  &kp A   &trans  &trans  &trans  &trans  &trans
+&bt BT_DISC 3  &trans         &trans         &trans  &trans      &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+&bt BT_DISC 2  &bt BT_DISC 0  &bt BT_DISC 1  &trans  &trans      &trans                  &trans  &trans  &trans  &trans  &trans  &trans
             >;
         };
     };
